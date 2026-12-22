@@ -1,0 +1,1 @@
+# streamdeck-solidcraft-profile-issues
